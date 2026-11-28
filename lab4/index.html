@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab4</title>
+</head>
+
+<body>
+    <header>
+        <h1>
+            Student card FORM
+        </h1>
+    </header>
+    <main>
+        <section>
+            <form action="." method="post">
+
+                <h2>Personal Information</h2>
+                <fieldset>
+                    <legend>Provide your details</legend>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="fullname">
+                    <br>
+                    <br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <br>
+                    <br>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="5">
+                    <br>
+                    <br>
+                    <label for="number">Age:</label>
+                    <input type="number" id="number" name="number" min="1" max="110">
+                    <br>
+                    <br>
+                    <label for="date">Date of Birth:</label>
+                    <input type="date" id="date" name="date">
+                    <br>
+                    <br>
+                    <label for="radio">Gender:</label>
+                    <br>
+                    <label for="Male">Male</label>
+                    <input type="radio" id="Male" name="gender">
+                    <br>
+                    <lable for="Female">Female</lable>
+                    <input type="radio" id="Female" name="gender">
+                    <br>
+                    <lable for="Other">Other</lable>
+                    <input type="radio" id="Other" name="gender">
+                    
+                    <br>
+                    <br>
+                    
+                    <label for="checkbox">Known Languages</label>
+                    <br>
+                    <label for="checkbox">English</label>
+                    <input type="checkbox" id="English" name="English">
+                    <br>
+                    <label for="checkbox">Ukrainian</label>
+                    <input type="checkbox" id="Ukrainian" name="Ukrainian">
+                    <br>
+                    <label for="checkbox">Spanish</label>
+                    <input type="checkbox" id="Spanish" name="Spanish">
+                    <br>
+                    <label for="checkbox">French</label>
+                    <input type="checkbox" id="French" name="French">
+
+                    <br>
+                    <br>
+
+                    <label for="select">Country:</label>
+                    <select name="country" id="select">
+                        <option value="">None of below</option>
+                        <option value="english">England</option>
+                        <option value="ukrainian">Ukraine</option>
+                        <option value="german">Germany</option>
+                        <option value="french">France</option>
+                        <option value="spanish">Spain</option>
+                        <option value="polish">Poland</option>
+                    </select>
+                    <br>
+                    <br>
+                   
+                    </fieldset>
+
+                    <h2>College Subjects</h2>
+
+                    <fieldset>
+                    <legend>Select your subjects</legend>
+                    <label for="select multiple">College subjects</label>
+                    <select name="subjects" id="select multiple" multiple>
+                        <option value="math">Math</option>
+                        <option value="physics">Physics</option>
+                        <option value="chemistry">Chemistry</option>
+                        <option value="biology">Biology</option>
+                        <option value="computer-science">Computer Science</option>
+                    </select>
+
+                    <br>
+                    <br>
+
+                     <label for="range">Interests in Computer Science:</label>
+                    <input type="range" id="range" name="interests" min="0" max="100">
+                </fieldset>
+
+                <h2>Skill Assessment</h2>
+
+                <fieldset>
+
+                    <legend>Assess your Skills</legend>
+                    <label for="textarea">Describe your skills:</label>
+                    <br>
+                    <textarea placeholder="List your skills here..." id="textarea" name="additional-info" rows="4" cols="50"></textarea>
+
+                    <br>
+                    <br>
+
+                    <label for="file">Upload your resume:</label>
+                    <br>
+                    <input type="file" id="file" name="skills-document">
+
+                    <br>
+                    <br>
+
+                     <label for="color">Pick your favorite color:</label>
+                    <input type="color" id="color" name="favorite-color">
+
+                    <br>
+                    <br>
+
+                    <label for="time">Preferred study time:</label>
+                    <input type="time" id="time" name="preferred-study-time">
+
+                    
+                    <br>
+                    <br>
+                     <input type="submit">
+
+                </fieldset>                    
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>©Copyright 2026 by Roman. All rights reversed.</p>
+    </footer>
+</body>
+
+</html>
