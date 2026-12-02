@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prakt 3</title>
+    <title>World Trivia — Інтелектуальний портал</title>
     <link rel="stylesheet" href="/prakt3/css/styles.css">
 </head>
 <body>
-    <header class="site-header">
-        <nav aria-label="Головна навігація">
-            <ul class="nav-list">
+    <header class="top-bar">
+        <div class="brand-title">WORLD TRIVIA</div>
+        <nav aria-label="Навігація по розділах сайту">
+            <ul class="menu-flex">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#trivia">Trivia</a></li>
                 <li><a href="#categories">Categories</a></li>
@@ -20,31 +21,59 @@
         </nav>
     </header>
 
-    <main>
-        <section id="home" class="section-block">
-            <h1>Ласкаво просимо до World Trivia!</h1>
+    <main class="container">
+        <section id="home" class="content-card hero-box">
+            <h1>Відкривай світ знань разом із World Trivia</h1>
             <p>
-                <strong>World Trivia</strong> - це міжнародна освітньо-розважальна платформа для поціновувачів інтелектуальних вікторин, 
-                загадок та цікавих фактів з усього світу. Перевірте свою ерудицію, змагайтеся з гравцями з різних країн та відкривайте 
-                нові горизонти знань щодня!
+                Ласкаво просимо на платформу щоденних інтелектуальних викликів! Тут зібрані найцікавіші факти 
+                з історії, науки, мистецтва та географії. Проходьте тематичні раунди, покращуйте власний рейтинг 
+                та змагайтеся за першість у глобальній таблиці лідерів.
             </p>
         </section>
 
-        <section id="trivia" class="section-block">
-            <h2>Цікаві факти дня (Trivia)</h2>
+        <section id="trivia" class="content-card">
+            <h2>Цікаві факти (Trivia)</h2>
 
-            <article class="trivia-item">
-                <img src="assets/SS1.jpg" alt="Ілюстрація космосу та зірок">
-                <div>
-                    <h3>Найдавніший університет</h3>
-                    <p>Університет Аль-Карауїн у Марокко, заснований у 859 році нашої ери, вважається найстарішим безперервно діючим навчальним закладом у світі.</p>
+            <div class="fact-row">
+                <img src="img/octopus.jpg" alt="Восьминіг у морській воді">
+                <div class="fact-text">
+                    <h3>Три серця та блакитна кров</h3>
+                    <p>У восьминогів три серця: два перекачують кров через зябра, а третє — по всьому тілу. Через високий вміст міді їхня кров має блакитний відтінок.</p>
                 </div>
-            </article>
+            </div>
+
+            <div class="fact-row">
+                <img src="img/eiphel tower.jpg" alt="Ейфелева вежа влітку">
+                <div class="fact-text">
+                    <h3>Ейфелева вежа «росте» влітку</h3>
+                    <p>Через теплове розширення металу в спекотні літні дні висота Ейфелевої вежі в Парижі може збільшуватися на 15 сантиметрів.</p>
+                </div>
+            </div>
+
+            <div class="fact-row">
+                <img src="img/Honey.jpg" alt="Скляна банка з натуральним медом">
+                <div class="fact-text">
+                    <h3>Продукт без терміну придатності</h3>
+                    <p>Натуральний мед ніколи не псується завдяки низькому вмісту вологи та кислому середовищу. Археологи знаходили їстівний мед у давньоєгипетських гробницях.</p>
+                </div>
+            </div>
         </section>
 
-        <section id="scores" class="section-block">
-            <h2>Таблиця лідерів</h2>
-            <table class="scores-table">
+        <section id="categories" class="content-card">
+            <h2>Категорії вікторин</h2>
+            <ul class="cat-grid">
+                <li><a href="#scores">Астрономія та космос</a></li>
+                <li><a href="#scores">Світова історія</a></li>
+                <li><a href="#scores">Біологія та природа</a></li>
+                <li><a href="#scores">Література й мистецтво</a></li>
+                <li><a href="#scores">Технології та винаходи</a></li>
+                <li><a href="#scores">Країни та столиці</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="content-card">
+            <h2>Рейтинг гравців (Scores)</h2>
+            <table class="leaderboard">
                 <thead>
                     <tr>
                         <th>Rank</th>
@@ -57,73 +86,79 @@
                 </thead>
                 <tbody>
                     <tr>
-                      <td>1</td>
-                        <td>Вацлав Роман</td>
-                        <td>9850</td>
+                        <td>1</td>
+                        <td>Олександр Ковальчук</td>
+                        <td>10450</td>
                         <td>Україна</td>
-                        <td>Наука і технології</td>
-                        <td>2025-05-10</td>
+                        <td>Астрономія та космос</td>
+                        <td>2026-11-28</td>
                     </tr>
                     <tr>
                         <td>2</td>
-                        <td>Elena Rostova</td>
-                        <td>9420</td>
+                        <td>Marta Kowalska</td>
+                        <td>9980</td>
                         <td>Польща</td>
-                        <td>Географія світу</td>
-                        <td>2025-05-11</td>
+                        <td>Світова історія</td>
+                        <td>2026-11-29</td>
                     </tr>
                     <tr>
                         <td>3</td>
-                        <td>Marcus Vance</td>
-                        <td>9100</td>
-                        <td>Канада</td>
-                        <td>Історія та культура</td>
-                        <td>2025-05-12</td>
+                        <td>Liam O'Connor</td>
+                        <td>9610</td>
+                        <td>Ірландія</td>
+                        <td>Технології та винаходи</td>
+                        <td>2026-11-30</td>
                     </tr>
                     <tr>
                         <td>4</td>
-                        <td>Софія Мельник</td>
-                        <td>8890</td>
+                        <td>Дарина Савченко</td>
+                        <td>9340</td>
                         <td>Україна</td>
-                        <td>Кіно та музика</td>
-                        <td>2025-05-12</td>
-                    </tr>  
+                        <td>Біологія та природа</td>
+                        <td>2026-12-01</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Hanna Lindqvist</td>
+                        <td>9120</td>
+                        <td>Швеція</td>
+                        <td>Країни та столиці</td>
+                        <td>2026-12-02</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
-        <section id="subscribe" class="section-block">
-            <h2>Щоденний виклик</h2>
-            <p>Отримуйте нову інтелектуальну загадку щоранку прямо на вашу пошту.</p>
-            <button type="button" class="btn-subscribe" aria-label="Підписатися на розсилку Puzzle of the Day">
+        <section id="subscribe" class="content-card subscribe-box">
+            <h2>Підписка на загадку дня</h2>
+            <p>Щодня о 09:00 ми надсилаємо одне нестандартне запитання для тренування логіки та ерудиції.</p>
+            <button type="button" class="puzzle-btn" aria-label="Оформити підписку на Puzzle of the Day">
                 Підписатися на «Puzzle of the Day»
-                <span class="sr-only">(відкриє форму швидкої підписки)</span>
+                <span class="visually-hidden">(натисніть для активації щоденної розсилки)</span>
             </button>
         </section>
 
-        <section id="contact" class="section-block">
-            <h2>Зв'яжіться з нами</h2>
-            <p>Маєте запитання чи пропозиції нових запитань для вікторини? Напишіть нам!</p>
-            
-            <form class="contact-form" action="#" method="post">
-                <label for="user-name">Ваше ім'я:</label>
-                <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+        <section id="contact" class="content-card">
+            <h2>Зворотний зв'язок</h2>
+            <p>Запропонуйте власне запитання для бази World Trivia або напишіть команді проєкту.</p>
 
-                <label for="user-email">Електронна пошта (Email):</label>
-                <input type="email" id="user-email" name="email" placeholder="example@mail.com" required>
+            <form class="feedback-form" action="#" method="post">
+                <label for="sender-name">Ім’я</label>
+                <input type="text" id="sender-name" name="sender-name" placeholder="Введіть ваше ім’я" required>
 
-                <label for="user-message">Повідомлення:</label>
-                <textarea id="user-message" name="message" rows="4" placeholder="Текст вашого повідомлення..." required></textarea>
+                <label for="sender-email">Email</label>
+                <input type="email" id="sender-email" name="sender-email" placeholder="name@domain.com" required>
 
-                <button type="submit" class="btn-submit">Надіслати повідомлення</button>
+                <label for="sender-msg">Повідомлення</label>
+                <textarea id="sender-msg" name="sender-msg" rows="5" placeholder="Ваше повідомлення..." required></textarea>
+
+                <button type="submit" class="send-btn">Надіслати</button>
             </form>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <p>&copy; 2025 World Trivia. Всі права захищено.</p>
+    <footer class="bottom-bar">
+        <p>&copy; 2026 World Trivia. Усі права захищено.</p>
     </footer>
-    </main>
 </body>
 </html>

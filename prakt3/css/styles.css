@@ -1,5 +1,6 @@
+/* 3.4 Оформлення сторінки та шапки */
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, sans-serif;
     font-size: 16px;
     color: #333;
     background-color: #f4f4f4;
@@ -7,18 +8,22 @@ body {
     padding: 0;
 }
 
-main {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 15px;
-}
-
-.site-header {
+.top-bar {
     background-color: #333;
-    padding: 10px 0;
+    padding-top: 12px;
+    padding-bottom: 6px;
 }
 
-.nav-list {
+.brand-title {
+    color: #ffffff;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 3.3 Оформлення навігаційного меню */
+.menu-flex {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -27,26 +32,33 @@ main {
     flex-wrap: wrap;
 }
 
-.nav-list li {
+.menu-flex li {
     margin: 10px;
 }
 
-.nav-list a {
+.menu-flex a {
     color: white;
     text-decoration: none;
-    font-weight: bold;
+    letter-spacing: 0.5px;
 }
 
-.nav-list a:hover {
+.menu-flex a:hover {
     text-decoration: underline;
 }
 
-/* Загальні стилі для секцій */
-.section-block {
+/* Контейнер та картки розділів */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.content-card {
     background-color: #ffffff;
-    padding: 20px;
-    margin: 20px 0;
-    border-radius: 5px;
+    padding: 22px;
+    margin: 22px 0;
+    border-left: 4px solid #0654b3;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 /* 3.5 Розділ Home */
@@ -57,149 +69,174 @@ main {
 }
 
 #home h1 {
-    color: #065463;
+    color: #0654b3;
     margin-top: 0;
 }
 
 /* 3.6 Розділ Trivia */
-.trivia-item {
+.fact-row {
     display: flex;
     align-items: center;
-    margin-bottom: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ececec;
 }
 
-.trivia-item:last-child {
-    margin-bottom: 0;
+.fact-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
 }
 
-.trivia-item img {
+.fact-row img {
     width: 150px;
-    height: 150px;
+    height: 110px;
     object-fit: cover;
     margin-right: 20px;
     border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.fact-text h3 {
+    margin: 0 0 8px 0;
+    color: #222;
+}
+
+.fact-text p {
+    margin: 0;
+    line-height: 1.5;
 }
 
 /* 3.7 Розділ Categories */
-.categories-list {
+.cat-grid {
     list-style: none;
     padding: 0;
     margin: 0;
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 12px;
 }
 
-.categories-list a {
+.cat-grid a {
+    display: inline-block;
     color: #0654b3;
     text-decoration: none;
-    padding: 8px 14px;
-    border: 1px solid #0654b3;
-    border-radius: 4px;
-    display: inline-block;
-    transition: background-color 0.3s, color 0.3s;
+    background-color: #eef4fc;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
-.categories-list a:hover {
+.cat-grid a:hover {
     background-color: #0654b3;
-    color: white;
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
 /* 3.8 Таблиця результатів (Scores) */
-.scores-table {
+.leaderboard {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 10px;
 }
 
-.scores-table th,
-.scores-table td {
+.leaderboard th,
+.leaderboard td {
     padding: 8px;
-    border: 1px solid #ddd;
+    border-bottom: 1px solid #d8d8d8;
     text-align: left;
 }
 
-.scores-table th {
+.leaderboard th {
     background-color: #333;
     color: white;
 }
 
-.scores-table tbody tr:nth-child(even) {
-    background-color: #f9f9f9;
+.leaderboard tbody tr:hover {
+    background-color: #f0f6ff;
 }
 
 /* 3.10 Розділ Subscribe та анімація пульсації */
-@keyframes pulse {
+.subscribe-box {
+    text-align: center;
+}
+
+@keyframes buttonPulse {
     0% {
         transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(6, 84, 99, 0.7);
+        box-shadow: 0 0 0 0 rgba(6, 84, 179, 0.65);
     }
-    70% {
-        transform: scale(1.04);
-        box-shadow: 0 0 0 12px rgba(6, 84, 99, 0);
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 14px rgba(6, 84, 179, 0);
     }
     100% {
         transform: scale(1);
-        box-shadow: 0 0 0 0 rgba(6, 84, 99, 0);
+        box-shadow: 0 0 0 0 rgba(6, 84, 179, 0);
     }
 }
 
-.btn-subscribe {
-    background-color: #065463;
-    color: white;
+.puzzle-btn {
+    background-color: #0654b3;
+    color: #ffffff;
     border: none;
-    padding: 14px 24px;
+    padding: 14px 28px;
     font-size: 16px;
     font-weight: bold;
-    border-radius: 5px;
+    border-radius: 6px;
     cursor: pointer;
-    animation: pulse 2s infinite;
-    transition: background-color 0.3s ease;
+    animation: buttonPulse 2.2s infinite ease-in-out;
+    transition: background-color 0.25s ease;
 }
 
-.btn-subscribe:hover {
-    background-color: #043b46;
+.puzzle-btn:hover {
+    background-color: #04397a;
 }
 
 /* 3.9 Контактна форма */
-.contact-form {
+.feedback-form {
     display: flex;
     flex-direction: column;
 }
 
-.contact-form label {
+.feedback-form label {
     margin-top: 10px;
     font-weight: bold;
 }
 
-.contact-form input,
-.contact-form textarea {
+.feedback-form input,
+.feedback-form textarea {
     margin-top: 10px;
     padding: 10px;
-    border: 1px solid #ccc;
+    border: 1px solid #bbb;
     border-radius: 4px;
-    font-family: inherit;
+    font-family: Arial, sans-serif;
     font-size: 16px;
 }
 
-.btn-submit {
-    margin-top: 15px;
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+    outline: 2px solid #0654b3;
+    border-color: #0654b3;
+}
+
+.send-btn {
+    margin-top: 10px;
     padding: 10px;
-    background-color: #0654b3;
-    color: white;
+    background-color: #333;
+    color: #ffffff;
     border: none;
     border-radius: 4px;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.25s ease;
 }
 
-.btn-submit:hover {
-    background-color: #043a7d;
+.send-btn:hover {
+    background-color: #0654b3;
 }
 
-/* 3.11 Клас прихованого тексту для screen reader */
-.sr-only {
+/* 3.11 Прихований текст для screen reader */
+.visually-hidden {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -212,28 +249,10 @@ main {
 }
 
 /* Футер */
-.site-footer {
+.bottom-bar {
     background-color: #333;
-    color: white;
+    color: #ffffff;
     text-align: center;
-    padding: 15px 0;
-    margin-top: 30px;
-}
-
-/* Адаптивність для мобільних пристроїв */
-@media (max-width: 600px) {
-    .trivia-item {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .trivia-item img {
-        margin-right: 0;
-        margin-bottom: 15px;
-    }
-
-    .scores-table {
-        display: block;
-        overflow-x: auto;
-    }
+    padding: 16px;
+    margin-top: 24px;
 }
